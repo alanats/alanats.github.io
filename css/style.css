@@ -229,10 +229,11 @@ img {
         width: 40%;
     }
 }
-.highlight {
-    background-color: rgba(227, 94, 33, 0.8) !important;
-    color: white !important;
-    display: inline-block;
+.description .highlight {
+    background-color: var(--secondary);
+    color: var(--primaryText);
     padding: 3px 6px;
     border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
 }
